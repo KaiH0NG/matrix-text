@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matrix 数字雨 + 彩蛋</title>
+    <meta name="description" content="黑客帝国风格数字雨，带可点击彩蛋与动态形状" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="matrix-canvas" aria-label="Matrix 数字雨画布"></canvas>
+
+    <!-- Intro overlay (Step 1) -->
+    <div id="intro" class="intro" aria-modal="true" role="dialog" aria-labelledby="intro-title">
+      <div class="intro-panel">
+        <h1 id="intro-title" class="intro-title">Matrix Text</h1>
+        <p class="intro-sub">Type your message in English. We will render it with the Matrix rain.</p>
+        <div class="intro-controls">
+          <input id="intro-input" class="intro-input" type="text" maxlength="48" placeholder="Type here (A–Z, 0–9, space)" autocomplete="off" />
+          <button id="intro-go" class="intro-btn" aria-label="Render">Render</button>
+        </div>
+        <div id="intro-hint" class="intro-hint">Press Enter to continue</div>
+        <div id="intro-error" class="intro-error" aria-live="polite" hidden></div>
+      </div>
+    </div>
+
+    <noscript>
+      需要启用 JavaScript 才能观看数字雨。
+    </noscript>
+
+    <script defer src="script.js"></script>
+  </body>
+  </html>
+
+
